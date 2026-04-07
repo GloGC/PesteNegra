@@ -1,0 +1,89 @@
+{
+  "description": "Esdeveniments clau de l'expansió de la Pesta Negra (1346-1351).",
+  "events": [
+    {
+      "year": 1346,
+      "month": 1,
+      "title": "Setge de Caffa",
+      "description": "L'exèrcit mongol catapulta cadàvers infectats dins la ciutat genovesa de Caffa a Crimea. Els mercaders genovesos fugen per mar.",
+      "type": "origin"
+    },
+    {
+      "year": 1347,
+      "month": 5,
+      "title": "Constantinoble cau",
+      "description": "La plaga arriba a Constantinoble, la major ciutat entre Europa i Àsia. La mortalitat és devastadora.",
+      "type": "major"
+    },
+    {
+      "year": 1347,
+      "month": 10,
+      "title": "Messina: la plaga arriba a Europa",
+      "description": "Vaixells genovesos atraquen a Messina (Sicília) amb tripulacions malaltes i rates infectades. L'inici del desastre europeu.",
+      "type": "critical"
+    },
+    {
+      "year": 1348,
+      "month": 1,
+      "title": "Itàlia i el sud de França",
+      "description": "Gènova, Venècia, Marsella i Dubrovnik. La plaga s'estén pels principals ports mediterranis simultàniament.",
+      "type": "major"
+    },
+    {
+      "year": 1348,
+      "month": 3,
+      "title": "Florència i el Decameró",
+      "description": "La plaga arrasa Florència. Giovanni Boccaccio descriu l'horror al Decameró, una de les obres literàries més importants de l'època.",
+      "type": "cultural"
+    },
+    {
+      "year": 1348,
+      "month": 3,
+      "title": "Milà resisteix",
+      "description": "Milà imposa quarantenes brutals: les cases amb malalts es segellen amb els ocupants a dins. La mortalitat és la més baixa de les grans ciutats italianes (~15%).",
+      "type": "resistance"
+    },
+    {
+      "year": 1348,
+      "month": 6,
+      "title": "París",
+      "description": "La plaga arriba a París, la major ciutat d'Europa occidental (~200.000 hab.). S'estima que mor la meitat de la població.",
+      "type": "major"
+    },
+    {
+      "year": 1348,
+      "month": 9,
+      "title": "Londres",
+      "description": "La plaga creua el Canal de la Manxa des de Bordeus i arriba a Londres a través dels ports del sud d'Anglaterra.",
+      "type": "major"
+    },
+    {
+      "year": 1349,
+      "month": 1,
+      "title": "Pogroms del Rin",
+      "description": "A Estrasburg i altres ciutats del Rin, es culpa els jueus d'enverinar els pous. Milers són massacrats. El Papa Climent VI condemna les persecucions.",
+      "type": "social"
+    },
+    {
+      "year": 1349,
+      "month": 6,
+      "title": "Escandinàvia i la Lliga Hanseàtica",
+      "description": "La plaga arriba a Bergen (Noruega) en un vaixell des d'Anglaterra. S'estén per les ciutats hanseàtiques: Hamburg, Lübeck, Estocolm.",
+      "type": "major"
+    },
+    {
+      "year": 1350,
+      "month": 1,
+      "title": "Europa de l'Est",
+      "description": "L'avanç continua cap a l'est, tot i que Polònia i parts de Bohèmia experimenten mortalitats significativament menors.",
+      "type": "resistance"
+    },
+    {
+      "year": 1351,
+      "month": 6,
+      "title": "Moscou: el final de la primera onada",
+      "description": "La plaga arriba a Moscou. La primera onada de la Pesta Negra acaba, havent matat entre 75 i 200 milions de persones.",
+      "type": "major"
+    }
+  ]
+}

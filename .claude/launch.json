@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "peste-negra",
+      "runtimeExecutable": "/opt/homebrew/bin/node",
+      "runtimeArgs": ["/Users/glo/Desktop/PesteNegra/server.js"],
+      "port": 8080
+    }
+  ]
+}

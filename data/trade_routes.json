@@ -1,0 +1,127 @@
+{
+  "description": "Rutes comercials medievals principals d'Europa, s. XIV. Simplificades per a visualització. Basades en dades de ORBIS/DARMC i Benedictow (2004).",
+  "routes": [
+    {
+      "name": "Ruta de la Seda Marítima",
+      "type": "maritime",
+      "importance": "high",
+      "description": "Ruta principal del comerç oriental cap a Europa. Vector inicial de la plaga segons Benedictow.",
+      "path": [
+        [29.92, 31.20],
+        [28.98, 41.01],
+        [35.38, 45.02],
+        [28.98, 41.01],
+        [18.09, 42.65],
+        [12.34, 45.44],
+        [8.93, 44.41]
+      ]
+    },
+    {
+      "name": "Ruta Mediterrània Occidental",
+      "type": "maritime",
+      "importance": "high",
+      "description": "Connexió dels ports italians amb Espanya i França. Via de propagació ràpida de la plaga.",
+      "path": [
+        [8.93, 44.41],
+        [15.55, 38.19],
+        [14.27, 40.85],
+        [12.50, 41.90],
+        [10.40, 43.72],
+        [5.37, 43.30],
+        [2.17, 41.39],
+        [-0.38, 39.47],
+        [-5.98, 37.39],
+        [-9.14, 38.72]
+      ]
+    },
+    {
+      "name": "Ruta Atlàntica",
+      "type": "maritime",
+      "importance": "medium",
+      "description": "Connexió marítima des d'Ibèria cap a les Illes Britàniques. La plaga va arribar a Anglaterra per aquesta via.",
+      "path": [
+        [-9.14, 38.72],
+        [-0.58, 44.84],
+        [-2.59, 51.45],
+        [-0.13, 51.51],
+        [-6.26, 53.35]
+      ]
+    },
+    {
+      "name": "Ruta Hanseàtica (Mar del Nord / Bàltic)",
+      "type": "maritime",
+      "importance": "high",
+      "description": "Xarxa comercial de la Lliga Hanseàtica. Va portar la plaga a Escandinàvia i el Bàltic.",
+      "path": [
+        [-0.13, 51.51],
+        [3.22, 51.21],
+        [9.99, 53.55],
+        [10.69, 53.87],
+        [5.32, 60.39],
+        [18.07, 59.33]
+      ]
+    },
+    {
+      "name": "Ruta del Rin",
+      "type": "river",
+      "importance": "high",
+      "description": "Artèria comercial fluvial des dels Alps fins al Mar del Nord. Benedictow la identifica com a via clau de propagació cap al nord d'Europa.",
+      "path": [
+        [8.93, 44.41],
+        [9.19, 45.46],
+        [7.75, 48.57],
+        [6.96, 50.94],
+        [3.22, 51.21]
+      ]
+    },
+    {
+      "name": "Ruta del Danubi",
+      "type": "river",
+      "importance": "medium",
+      "description": "Connexió fluvial cap a Europa central i oriental.",
+      "path": [
+        [12.34, 45.44],
+        [16.37, 48.21],
+        [19.94, 50.06],
+        [28.98, 41.01]
+      ]
+    },
+    {
+      "name": "Ruta terrestre França interior",
+      "type": "land",
+      "importance": "medium",
+      "description": "Camins comercials per l'interior de França.",
+      "path": [
+        [5.37, 43.30],
+        [4.81, 43.95],
+        [1.44, 43.60],
+        [-0.58, 44.84],
+        [2.35, 48.86]
+      ]
+    },
+    {
+      "name": "Ruta terrestre alemanya",
+      "type": "land",
+      "importance": "medium",
+      "description": "Camins entre les principals ciutats del Sacre Imperi Romanogermànic.",
+      "path": [
+        [6.96, 50.94],
+        [11.08, 49.45],
+        [14.44, 50.08],
+        [16.37, 48.21]
+      ]
+    },
+    {
+      "name": "Ruta cap a Rússia",
+      "type": "land",
+      "importance": "low",
+      "description": "Ruta tardana d'expansió cap a l'est. L'última fase de la primera onada.",
+      "path": [
+        [10.69, 53.87],
+        [18.07, 59.33],
+        [31.28, 58.52],
+        [37.62, 55.76]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Pesta Negra (1347–1351) — Visualització de Dades</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <h1 class="site-title">La Pesta Negra</h1>
+        <p class="site-subtitle">Europa, 1347 – 1351</p>
+        <nav class="tab-nav">
+            <button class="tab-btn active" data-tab="info">Informació</button>
+            <button class="tab-btn" data-tab="minard">Avanç de la Plaga</button>
+            <button class="tab-btn" data-tab="snow">Rutes i Mortalitat</button>
+        </nav>
+    </header>
+
+    <main class="content">
+        <!-- TAB 1: Informació -->
+        <section id="tab-info" class="tab-panel active">
+            <div class="info-container">
+                <div class="info-section">
+                    <h2>La major catàstrofe demogràfica de la història europea</h2>
+                    <p>
+                        Entre 1347 i 1351, la pesta bubònica va arrasar Europa, acabant amb entre el 30% i el 60%
+                        de la població del continent. El que va començar a les estepes d'Àsia Central va arribar a
+                        Europa a través dels vaixells mercants genovesos que van atracar a Messina (Sicília) a
+                        l'octubre de 1347, portant rates infectades amb el bacteri <em>Yersinia pestis</em>.
+                    </p>
+                </div>
+
+                <div class="info-section">
+                    <h2>El vector: les rutes comercials</h2>
+                    <p>
+                        La plaga no es va estendre de manera aleatòria. Va seguir les artèries del comerç medieval:
+                        ports marítims, rius navegables i camins comercials. Les ciutats més connectades
+                        —Gènova, Marsella, Venècia, Bruges— van ser les primeres a caure. Les regions aïllades
+                        del comerç internacional, com parts de Polònia o Milà (que va imposar quarantenes
+                        primerenques), van patir significativament menys.
+                    </p>
+                </div>
+
+                <div class="info-section">
+                    <h2>Cronologia de l'avanç</h2>
+                    <div class="timeline-visual">
+                        <div class="timeline-event">
+                            <span class="timeline-date">Oct 1347</span>
+                            <span class="timeline-desc">Arriba a Messina (Sicília) en vaixells genovesos des de Caffa (Crimea)</span>
+                        </div>
+                        <div class="timeline-event">
+                            <span class="timeline-date">Gen 1348</span>
+                            <span class="timeline-desc">Marsella i Gènova. S'estén per la costa mediterrània</span>
+                        </div>
+                        <div class="timeline-event">
+                            <span class="timeline-date">Jun 1348</span>
+                            <span class="timeline-desc">París, Londres. Penetra al nord d'Europa</span>
+                        </div>
+                        <div class="timeline-event">
+                            <span class="timeline-date">1349</span>
+                            <span class="timeline-desc">Alemanya, Països Baixos, Escandinàvia. L'avanç continua cap a l'est</span>
+                        </div>
+                        <div class="timeline-event">
+                            <span class="timeline-date">1350–1351</span>
+                            <span class="timeline-desc">Europa de l'Est i Rússia. La primera onada acaba</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <h2>La connexió climàtica: reintroduccions des d'Àsia</h2>
+                    <p>
+                        L'estudi de Schmid et al. (2015), publicat a <em>PNAS</em>, va analitzar 7.711 brots de
+                        pesta georeferenciats juntament amb 15 registres d'anells d'arbres d'Europa i Àsia.
+                        La seva conclusió principal és que la plaga no es va establir en reservoris europeus
+                        permanents, sinó que va ser reintroduïda repetidament a Europa des de reservoris
+                        de rosegadors a Àsia Central, a través de la xarxa comercial marítima, amb un
+                        retard d'aproximadament 15 anys respecte a fluctuacions climàtiques asiàtiques.
+                    </p>
+                    <p>
+                        Segons Benedictow (2004), la Pesta Negra va seguir un patró clar: des del sud de
+                        Rússia (1345) a Caffa, Crimea (1346), i d'allà a Constantinoble i Messina (1347),
+                        arribant als ports europeus continentals a principis de 1348. Aquesta seqüència
+                        demostra que les rutes comercials marítimes van ser el vector determinant de propagació.
+                    </p>
+                </div>
+
+                <div class="info-section">
+                    <h2>Sobre aquest projecte</h2>
+                    <p>
+                        Aquest treball presenta dues visualitzacions interactives inspirades en dos dels gràfics
+                        més cèlebres de la història de la visualització de dades:
+                    </p>
+                    <ul>
+                        <li><strong>Gràfic de Minard (1869)</strong> — Adaptat per mostrar l'avanç geogràfic
+                        i temporal de la plaga, amb la intensitat de mortalitat codificada en color i gruix.</li>
+                        <li><strong>Mapa de John Snow (1854)</strong> — Adaptat per correlacionar la severitat
+                        de la plaga amb la proximitat a rutes comercials medievals, buscant demostrar que
+                        el comerç va ser el vector principal de propagació.</li>
+                    </ul>
+                </div>
+
+                <div class="info-section sources">
+                    <h2>Fonts de dades</h2>
+                    <ul>
+                        <li>Biraben, J.-N. (1975). <em>Les hommes et la peste en France et dans les pays européens et méditerranéens</em>. Dataset digitalitzat disponible a Zenodo (Record 6587267).</li>
+                        <li>Schmid, B.V. et al. (2015). Climate-driven introduction of the Black Death. <em>PNAS</em>, 112(10), 3020–3025.</li>
+                        <li>Benedictow, O.J. (2004). <em>The Black Death 1346–1353: The Complete History</em>. Boydell Press.</li>
+                        <li>Our World in Data — Historical Pandemics.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 2: Gràfic Minard -->
+        <section id="tab-minard" class="tab-panel">
+            <div class="chart-header">
+                <h2>L'Avanç de la Pesta Negra per Europa</h2>
+                <p class="chart-description">
+                    Inspirat en el gràfic de Charles Joseph Minard sobre la campanya de Napoleó a Rússia.
+                    El color i la intensitat representen la severitat de la plaga a cada regió i moment.
+                </p>
+            </div>
+            <div class="chart-controls" id="minard-controls"></div>
+            <div class="chart-container" id="minard-container">
+                <div id="minard-chart"></div>
+                <div id="minard-timeline-slider"></div>
+            </div>
+            <div id="minard-tooltip" class="tooltip"></div>
+        </section>
+
+        <!-- TAB 3: Mapa Snow -->
+        <section id="tab-snow" class="tab-panel">
+            <div class="chart-header">
+                <h2>Rutes Comercials i Mortalitat</h2>
+                <p class="chart-description">
+                    Inspirat en el mapa de John Snow sobre el còlera a Londres (1854).
+                    Van ser les ciutats més connectades comercialment les més devastades?
+                </p>
+            </div>
+            <div class="chart-controls" id="snow-controls"></div>
+            <div class="chart-container" id="snow-container">
+                <div id="snow-map"></div>
+            </div>
+            <div id="snow-tooltip" class="tooltip"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Treball de Visualització de Dades — 2026</p>
+    </footer>
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://d3js.org/d3-geo-projection.v4.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/controls.js"></script>
+    <script src="js/minard-chart.js"></script>
+    <script src="js/snow-map.js"></script>
+</body>
+</html>
